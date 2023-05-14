@@ -1,0 +1,1 @@
+© Kauno technologijos universitetas, Kodo kepykla, 2023 m.
